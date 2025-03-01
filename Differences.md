@@ -28,4 +28,7 @@ GLFW handles well a screen spanning multiple monitors, detecting montors size an
 GLM_FORCE_CTOR_INIT removed, all vars initialized correctly
 and GLM experimental extensions reduced to the minimum.
 
+## Core
+there is a structure (ofCoreInternal) to help organize things that have to be in memory during OF execution.
+it helps keeping the core functionality more readable and avoid some deep shared pointers passing from lots of different functions (incrementing and decrementing count multiple times per frame)
 
