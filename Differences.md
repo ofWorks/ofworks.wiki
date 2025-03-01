@@ -32,3 +32,10 @@ and GLM experimental extensions reduced to the minimum.
 there is a structure (ofCoreInternal) to help organize things that have to be in memory during OF execution.
 it helps keeping the core functionality more readable and avoid some deep shared pointers passing from lots of different functions (incrementing and decrementing count multiple times per frame)
 
+## Make
+Make is now a template, you can include optionally. as ofGen uses a recipe instead of addons.make it doesn't need to be present.
+
+## Platforms, templates
+All is a template now. in the past a template mirrored a platform. now it is not true with VSCode for multiple platforms for example.
+Some templates like VSCode or ZED will add Make template automatically.
+ZED code editor now has a template integrated with ClangD 
