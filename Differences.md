@@ -1,5 +1,12 @@
 Most of OF Core is similar but there are some key differences:
 
+## Mac only
+for now. The idea was cleaning everything, making it work right with one platform before expanding to others.
+
+## Archs
+This fork builds core in one architecture, compiling faster for day to day use.
+if needed universal (fat) compilation it can be done uncommenting one line of Project.xcconfig
+
 ## ofxMath
 Classic Math files were removed from Core and moved to an addon in the case they are needed.
 All Core functionality was ported to use plain glm.
